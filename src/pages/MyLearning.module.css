@@ -1,0 +1,16 @@
+.sectionTitle { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; margin: 28px 0 16px; }
+.courseGrid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; margin-bottom: 8px; }
+.courseCard { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden; cursor: pointer; transition: all 0.2s; }
+.courseCard:hover { transform: translateY(-3px); box-shadow: var(--shadow-card); }
+.courseTop { padding: 14px 16px; display: flex; align-items: center; justify-content: space-between; }
+.statusBadge { font-size: 0.72rem; font-weight: 600; padding: 3px 10px; border-radius: 20px; }
+.certBtn { font-size: 0.75rem; color: var(--accent-3); font-family: var(--font-body); border: 1px solid rgba(52,211,153,0.3); border-radius: 8px; padding: 4px 10px; background: rgba(52,211,153,0.08); }
+.courseBody { padding: 14px 16px; }
+.courseBody h3 { font-family: var(--font-display); font-weight: 600; font-size: 0.9rem; margin-bottom: 4px; }
+.courseBody p { font-size: 0.78rem; color: var(--text-secondary); margin-bottom: 10px; }
+.progressInfo { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.progressInfo > div { flex: 1; }
+.progressInfo > span { font-size: 0.75rem; font-weight: 600; min-width: 32px; text-align: right; }
+.lessonInfo { font-size: 0.74rem; color: var(--text-muted); }
+@media (max-width: 900px) { .courseGrid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 600px) { .courseGrid { grid-template-columns: 1fr; } }

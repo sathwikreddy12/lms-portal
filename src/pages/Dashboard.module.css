@@ -1,0 +1,38 @@
+.mainGrid { display: grid; grid-template-columns: 1fr 360px; gap: 20px; }
+.rightCol { display: flex; flex-direction: column; gap: 20px; }
+.seeAll { display: flex; align-items: center; gap: 4px; font-size: 0.8rem; color: var(--accent); font-weight: 500; }
+.seeAll:hover { opacity: 0.8; }
+
+.courseList { display: flex; flex-direction: column; gap: 20px; }
+.courseRow { display: flex; align-items: center; gap: 14px; }
+.courseDot { width: 40px; height: 40px; border-radius: 12px; border: 1px solid; display: grid; place-items: center; flex-shrink: 0; }
+.courseInfo { flex: 1; min-width: 0; }
+.courseTitle { font-weight: 600; font-size: 0.88rem; margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.courseInstructor { font-size: 0.76rem; color: var(--text-secondary); margin-bottom: 8px; }
+.courseProgressRow { display: flex; align-items: center; gap: 10px; }
+.pct { font-size: 0.78rem; font-weight: 600; min-width: 32px; text-align: right; }
+.resumeBtn {
+  padding: 7px 14px; border-radius: 8px;
+  font-size: 0.78rem; font-weight: 600;
+  border: 1px solid color-mix(in srgb, var(--c, var(--accent)) 40%, transparent);
+  color: var(--c, var(--accent));
+  background: color-mix(in srgb, var(--c, var(--accent)) 8%, transparent);
+  font-family: var(--font-body);
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+.resumeBtn:hover { background: color-mix(in srgb, var(--c, var(--accent)) 18%, transparent); }
+
+.upcomingList { display: flex; flex-direction: column; gap: 14px; }
+.upcomingRow { display: flex; align-items: center; gap: 12px; }
+.upcomingDot { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; font-weight: 700; font-size: 0.75rem; flex-shrink: 0; }
+.upcomingTitle { font-size: 0.85rem; font-weight: 500; }
+.upcomingTime { font-size: 0.75rem; color: var(--text-secondary); }
+
+.activityList { display: flex; flex-direction: column; gap: 12px; }
+.activityRow { display: flex; align-items: flex-start; gap: 10px; }
+.activityInfo { display: flex; flex-direction: column; gap: 2px; }
+.activityLabel { font-size: 0.84rem; }
+.activityTime { font-size: 0.74rem; color: var(--text-secondary); }
+
+@media (max-width: 1100px) { .mainGrid { grid-template-columns: 1fr; } }

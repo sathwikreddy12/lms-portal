@@ -1,0 +1,29 @@
+.page { min-height: 100vh; display: grid; place-items: center; padding: 24px; position: relative; }
+.bg { position: fixed; inset: 0; pointer-events: none; }
+.blob1 { position: absolute; top: -120px; left: -120px; width: 500px; height: 500px; border-radius: 50%; background: radial-gradient(circle, rgba(79,142,247,0.1) 0%, transparent 70%); }
+.blob2 { position: absolute; bottom: -80px; right: -80px; width: 400px; height: 400px; border-radius: 50%; background: radial-gradient(circle, rgba(167,139,250,0.08) 0%, transparent 70%); }
+.card { position: relative; z-index: 1; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 40px; width: 100%; max-width: 420px; box-shadow: var(--shadow-card); animation: fadeUp 0.4s ease both; }
+.logo { display: flex; align-items: center; gap: 10px; margin-bottom: 32px; width: fit-content; }
+.logoMark { width: 36px; height: 36px; border-radius: 10px; background: linear-gradient(135deg, var(--accent), var(--accent-2)); display: grid; place-items: center; color: #fff; }
+.logo span { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; }
+.tabs { display: flex; gap: 0; background: var(--bg-secondary); border-radius: 10px; padding: 4px; margin-bottom: 28px; }
+.tab { flex: 1; padding: 9px; border-radius: 8px; font-size: 0.875rem; font-weight: 500; color: var(--text-secondary); transition: all 0.2s; font-family: var(--font-body); }
+.tab.active { background: var(--bg-card); color: var(--text-primary); box-shadow: 0 1px 4px rgba(0,0,0,0.3); }
+.field { margin-bottom: 18px; }
+.field label { display: block; font-size: 0.82rem; font-weight: 500; color: var(--text-secondary); margin-bottom: 7px; }
+.inputWrap { position: relative; display: flex; align-items: center; }
+.inputWrap svg:first-child { position: absolute; left: 14px; color: var(--text-muted); flex-shrink: 0; }
+.inputWrap input { width: 100%; background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 10px; padding: 11px 16px 11px 42px; font-size: 0.9rem; color: var(--text-primary); font-family: var(--font-body); outline: none; transition: border-color 0.2s; }
+.inputWrap input:focus { border-color: var(--border-active); }
+.eyeBtn { position: absolute; right: 12px; color: var(--text-muted); display: grid; place-items: center; transition: color 0.2s; }
+.eyeBtn:hover { color: var(--text-secondary); }
+.forgotRow { text-align: right; margin-bottom: 22px; }
+.forgotRow a { font-size: 0.8rem; color: var(--accent); }
+.submit { width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--accent); color: #fff; padding: 13px; border-radius: 11px; font-size: 0.95rem; font-weight: 600; font-family: var(--font-body); transition: all 0.2s; margin-bottom: 20px; }
+.submit:hover { background: var(--accent-hover); transform: translateY(-1px); box-shadow: 0 6px 20px var(--accent-glow); }
+.divider { display: flex; align-items: center; gap: 12px; color: var(--text-muted); font-size: 0.8rem; margin-bottom: 16px; }
+.divider::before, .divider::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+.social { width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; border: 1px solid var(--border); border-radius: 11px; padding: 12px; font-size: 0.875rem; font-weight: 500; color: var(--text-primary); background: var(--bg-secondary); font-family: var(--font-body); transition: all 0.2s; }
+.social:hover { border-color: rgba(255,255,255,0.15); background: var(--bg-card); }
+.terms { text-align: center; font-size: 0.75rem; color: var(--text-muted); margin-top: 20px; }
+.terms a { color: var(--accent); }

@@ -1,0 +1,10 @@
+.gradeList { display: flex; flex-direction: column; gap: 14px; }
+.gradeCard { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 22px; }
+.gradeHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.courseName { font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; }
+.gradeBadge { font-family: var(--font-display); font-weight: 800; font-size: 1.1rem; padding: 4px 16px; border-radius: 10px; }
+.scoreRow { display: grid; grid-template-columns: 1fr 1fr auto; gap: 24px; align-items: start; }
+.scoreLabel { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 6px; }
+.scores { display: flex; gap: 8px; flex-wrap: wrap; }
+.scores span { font-weight: 600; font-size: 0.88rem; background: rgba(255,255,255,0.04); padding: 3px 8px; border-radius: 6px; }
+.avgScore { font-family: var(--font-display); font-weight: 700; font-size: 1.4rem; }

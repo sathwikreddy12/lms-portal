@@ -1,0 +1,46 @@
+.back { display: flex; align-items: center; gap: 8px; color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 24px; transition: color 0.2s; }
+.back:hover { color: var(--text-primary); }
+.layout { display: grid; grid-template-columns: 1fr 360px; gap: 24px; align-items: start; }
+.left { display: flex; flex-direction: column; gap: 20px; }
+
+/* Player */
+.player { aspect-ratio: 16/9; background: #0d1117; border-radius: var(--radius-lg); overflow: hidden; position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; cursor: pointer; }
+.playerBg { position: absolute; inset: 0; background: radial-gradient(circle at 40% 40%, color-mix(in srgb, var(--c) 18%, transparent), transparent 70%); }
+.playerPlay { display: flex; flex-direction: column; align-items: center; gap: 16px; z-index: 1; }
+.playCircle { width: 72px; height: 72px; border-radius: 50%; background: rgba(255,255,255,0.15); backdrop-filter: blur(8px); border: 2px solid rgba(255,255,255,0.25); display: grid; place-items: center; transition: all 0.2s; }
+.player:hover .playCircle { background: rgba(255,255,255,0.25); transform: scale(1.05); }
+.playerPlay p { font-size: 0.9rem; color: rgba(255,255,255,0.7); }
+.playerBar { position: absolute; bottom: 0; left: 0; right: 0; padding: 12px 16px; background: linear-gradient(transparent, rgba(0,0,0,0.5)); display: flex; align-items: center; gap: 12px; }
+.playerProgress { flex: 1; height: 4px; background: rgba(255,255,255,0.2); border-radius: 10px; overflow: hidden; cursor: pointer; }
+.playerFill { height: 100%; border-radius: 10px; }
+.playerTime { font-size: 0.75rem; color: rgba(255,255,255,0.7); white-space: nowrap; font-family: var(--font-mono); }
+
+/* Info */
+.infoHeader { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.courseTitle { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; letter-spacing: -0.01em; }
+.courseMeta { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 14px; }
+.courseMeta span { display: flex; align-items: center; gap: 6px; }
+.courseDesc { font-size: 0.875rem; color: var(--text-secondary); line-height: 1.65; margin-bottom: 18px; }
+.instructorRow { display: flex; align-items: center; gap: 12px; padding: 14px; background: var(--bg-secondary); border-radius: var(--radius-sm); margin-bottom: 18px; }
+.instructorAvatar { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--border); }
+.instructorName { font-weight: 600; font-size: 0.9rem; }
+.instructorTitle { font-size: 0.76rem; color: var(--text-secondary); margin-top: 2px; }
+.progressRow { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--text-secondary); margin-bottom: 8px; }
+
+/* Curriculum */
+.curriculumTitle { font-family: var(--font-display); font-weight: 600; font-size: 1rem; margin-bottom: 14px; }
+.section { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 8px; }
+.secHeader { width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; color: var(--text-primary); font-family: var(--font-body); cursor: pointer; }
+.secHeader:hover { background: rgba(255,255,255,0.02); }
+.secTitle { font-weight: 600; font-size: 0.875rem; display: block; }
+.secCount { font-size: 0.74rem; color: var(--text-secondary); }
+.lessonList { border-top: 1px solid var(--border); }
+.lessonRow { display: flex; align-items: center; gap: 10px; padding: 10px 16px; font-size: 0.82rem; cursor: pointer; transition: background 0.15s; }
+.lessonRow:hover { background: rgba(255,255,255,0.03); }
+.lessonRow.active { background: rgba(79,142,247,0.1); }
+.lessonRow.done .lessonTitle { color: var(--text-secondary); }
+.lessonIcon { flex-shrink: 0; width: 18px; display: grid; place-items: center; }
+.lessonTitle { flex: 1; }
+.lessonDur { font-size: 0.74rem; color: var(--text-muted); font-family: var(--font-mono); }
+
+@media (max-width: 1100px) { .layout { grid-template-columns: 1fr; } }

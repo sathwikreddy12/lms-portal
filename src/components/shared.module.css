@@ -1,0 +1,53 @@
+.pageHeader { margin-bottom: 32px; animation: fadeUp 0.4s ease both; }
+.pageHeader h1 { font-family: var(--font-display); font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 4px; }
+.pageHeader p { color: var(--text-secondary); font-size: 0.9rem; }
+
+.statsRow { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; margin-bottom: 28px; }
+.statCard {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md);
+  padding: 20px; display: flex; align-items: center; gap: 16px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.statCard:hover { border-color: rgba(255,255,255,0.1); transform: translateY(-2px); }
+.statIcon {
+  width: 44px; height: 44px; border-radius: 12px;
+  display: grid; place-items: center; flex-shrink: 0;
+}
+.statInfo {}
+.statVal { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; line-height: 1; }
+.statLabel { font-size: 0.78rem; color: var(--text-secondary); margin-top: 3px; }
+
+.card {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 24px;
+}
+.cardHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.cardTitle { font-family: var(--font-display); font-weight: 600; font-size: 1rem; }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.grid3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+
+.badge {
+  display: inline-flex; align-items: center;
+  padding: 3px 10px; border-radius: 20px; font-size: 0.72rem; font-weight: 600;
+}
+.badgeBlue { background: rgba(79,142,247,0.15); color: var(--accent); }
+.badgeGreen { background: rgba(52,211,153,0.15); color: var(--accent-3); }
+.badgeYellow { background: rgba(251,191,36,0.15); color: var(--accent-warn); }
+.badgeRed { background: rgba(248,113,113,0.15); color: var(--accent-red); }
+.badgePurple { background: rgba(167,139,250,0.15); color: var(--accent-2); }
+
+.progressBar { height: 8px; background: var(--border); border-radius: 10px; overflow: hidden; }
+.progressFill { height: 100%; border-radius: 10px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transition: width 0.8s ease; }
+
+.emptyState {
+  text-align: center; padding: 60px 20px; color: var(--text-muted);
+}
+.emptyState h3 { color: var(--text-secondary); margin-bottom: 8px; }
+
+@media (max-width: 900px) {
+  .statsRow { grid-template-columns: repeat(2,1fr); }
+  .grid2, .grid3 { grid-template-columns: 1fr; }
+}
+@media (max-width: 500px) {
+  .statsRow { grid-template-columns: 1fr; }
+}

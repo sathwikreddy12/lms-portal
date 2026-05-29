@@ -1,0 +1,20 @@
+.topBar { display: flex; gap: 12px; margin-bottom: 24px; }
+.searchBox { display: flex; align-items: center; gap: 10px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 0 14px; flex: 1; }
+.searchBox svg { color: var(--text-muted); }
+.searchBox input { flex: 1; background: none; border: none; outline: none; padding: 10px 0; font-size: 0.875rem; color: var(--text-primary); font-family: var(--font-body); }
+.newBtn { display: flex; align-items: center; gap: 7px; padding: 10px 20px; border-radius: 10px; background: var(--accent); color: #fff; font-size: 0.875rem; font-weight: 600; font-family: var(--font-body); transition: all 0.2s; white-space: nowrap; }
+.newBtn:hover { background: var(--accent-hover); }
+.postList { display: flex; flex-direction: column; gap: 12px; }
+.post { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 22px; transition: all 0.2s; position: relative; }
+.post:hover { border-color: rgba(255,255,255,0.1); }
+.pin { position: absolute; top: 14px; right: 16px; display: flex; align-items: center; gap: 5px; font-size: 0.72rem; color: var(--accent-warn); background: rgba(251,191,36,0.1); padding: 3px 10px; border-radius: 20px; }
+.postHeader { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avatar { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); }
+.author { font-weight: 600; font-size: 0.875rem; display: block; }
+.meta { font-size: 0.74rem; color: var(--text-secondary); }
+.postTitle { font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; margin-bottom: 8px; line-height: 1.4; }
+.postBody { font-size: 0.84rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px; }
+.postFooter { display: flex; gap: 10px; }
+.likeBtn, .replyBtn { display: flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 8px; font-size: 0.8rem; font-weight: 500; border: 1px solid var(--border); color: var(--text-secondary); background: transparent; font-family: var(--font-body); transition: all 0.2s; }
+.likeBtn:hover, .replyBtn:hover { background: rgba(255,255,255,0.04); color: var(--text-primary); }
+.likeBtn.liked { color: var(--accent); border-color: rgba(79,142,247,0.3); background: rgba(79,142,247,0.08); }
